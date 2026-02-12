@@ -1,16 +1,16 @@
 import type { Bilingual, NavItem, Statistic, PracticeArea, Professional, Insight, Award } from "@/types";
 
 export const FIRM_NAME: Bilingual = { kr: "정앤김 법률사무소", en: "Jung & Kim Law" };
-export const FIRM_TAGLINE: Bilingual = { kr: "법의 깊이로, 세상의 넓이로.", en: "With the depth of law, the breadth of the world." };
+export const FIRM_TAGLINE: Bilingual = { kr: "신뢰를 전략으로, 법률을 해답으로.", en: "Trust as strategy, law as the answer." };
 export const FIRM_LOGO_TEXT: Bilingual = { kr: "정앤김", en: "정앤김" };
 
 // ── UI Strings ────────────────────────────────────────
 export const UI = {
   hero: {
-    line1: { kr: "법의 깊이로,", en: "With the depth of law," } as Bilingual,
-    line2: { kr: "세상의 넓이로.", en: "the breadth of the world." } as Bilingual,
+    line1: { kr: "신뢰를 전략으로,", en: "Trust as strategy," } as Bilingual,
+    line2: { kr: "법률을 해답으로.", en: "law as the answer." } as Bilingual,
     // Intentionally cross-language: shows opposite language as subtitle beneath the main heading
-    subtitleAlt: { kr: "With the depth of law, the breadth of the world.", en: "법의 깊이로, 세상의 넓이로." } as Bilingual,
+    subtitleAlt: { kr: "Trust as strategy, law as the answer.", en: "신뢰를 전략으로, 법률을 해답으로." } as Bilingual,
     ctaPractice: { kr: "전문분야 보기", en: "Our Practice" } as Bilingual,
     ctaContact: { kr: "상담 예약", en: "Book Consultation" } as Bilingual,
     scroll: { kr: "Scroll", en: "Scroll" } as Bilingual,
