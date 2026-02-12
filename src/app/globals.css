@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy-deep: #0A1628;
+  --color-navy-medium: #1B2D4A;
+  --color-navy-light: #2C4066;
+  --color-gold: #B8955A;
+  --color-gold-light: #D4B882;
+  --color-gold-muted: #C9A96E;
+  --color-off-white: #F8F6F3;
+  --color-light-gray: #EDEBE8;
+  --color-medium-gray: #8C8C8C;
+  --color-dark-gray: #3D3D3D;
+  --color-charcoal: #1A1A1A;
+  --color-footer-bg: #050D18;
+
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-serif: "Noto Serif KR", Georgia, serif;
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-dark-gray);
+    background-color: #ffffff;
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: #ffffff;
+  }
+}
+
+@layer components {
+  .section-padding {
+    padding-top: clamp(5rem, 10vw, 10rem);
+    padding-bottom: clamp(5rem, 10vw, 10rem);
+  }
+
+  .content-container {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(1.5rem, 5vw, 4rem);
+    padding-right: clamp(1.5rem, 5vw, 4rem);
+  }
+}
+
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  animation: ticker 30s linear infinite;
+}
